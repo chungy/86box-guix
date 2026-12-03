@@ -15,7 +15,7 @@
 (define-public libaaruformat
   (package
     (name "libaaruformat")
-    (version "1.0.0-beta.3.2")
+    (version "1.0.0-beta.4")
     (source
      (origin
        (method git-fetch)
@@ -25,7 +25,7 @@
               (recursive? #t)))
        (file-name (git-file-name name version))
        (sha256
-        (base32 "1wa1889skj7wywj324xpb12c8mx099hmh4x4z30g1p6zxk61xz04"))))
+        (base32 "0zpndzigx6lvyrg9ikkzwxldzyyss3j1s2f6hjbrm6kfhjzqrz1n"))))
     (build-system cmake-build-system)
     (arguments
      (list
