@@ -1,5 +1,5 @@
 ;;; GNU Guix --- Functional package management for GNU
-;;; Copyright © 2012-2023 Ludovic Courtès <ludo@gnu.org>
+;;; Copyright © 2012-2023, 2026 Ludovic Courtès <ludo@gnu.org>
 ;;; Copyright © 2013,2014 Mark H Weaver <mhw@netris.org>
 ;;; Copyright © 2014 Taylan Ulrich Bayırlı/Kammer <taylanbayirli@gmail.com>
 ;;; Copyright © 2015 David Thompson <davet@gnu.org>
@@ -18,6 +18,7 @@
 ;;; Copyright © 2024 Nicolas Graves <ngraves@ngraves.fr>
 ;;; Copyright © 2025 David Elsing <david.elsing@posteo.net>
 ;;; Copyright © 2025 Hilton Chain <hako@ultrarare.space>
+;;; Copyright © 2026 Sergio Pastor Pérez <sergio.pastorperez@gmail.com>
 ;;; This file is part of GNU Guix.
 ;;;
 ;;; GNU Guix is free software; you can redistribute it and/or modify it
@@ -97,6 +98,26 @@
   .
   ((indent-tabs-mode . nil)
 
+   (eval . (setq imenu-generic-expression
+                 (append
+                  `(("Gexp compiler"
+                     ,(rx bol (zero-or-more space)
+                          "(define-gexp-compiler"
+                          (one-or-more space)
+                          (zero-or-one "(")
+                          (group (one-or-more (or word (syntax symbol)))))
+                     1)
+                    ("Test"
+                     ,(rx bol (zero-or-more space)
+                          "(test-"
+                          (or "eq" "equal" "error" "assert" "equalm" "assertm")
+                          (one-or-more space)
+                          ?\"
+                          (group (one-or-more (not (any ?\"))))
+                          ?\")
+                     1))
+                  imenu-generic-expression)))
+
    ;; Emacs 28 changed the behavior of 'lisp-fill-paragraph', which causes the
    ;; first line of package descriptions to extrude past 'fill-column', and
    ;; somehow that is deemed more correct upstream (see:
@@ -133,6 +154,7 @@
    (eval . (put 'test-equalm 'scheme-indent-function 1))
    (eval . (put 'test-equal 'scheme-indent-function 1))
    (eval . (put 'test-eq 'scheme-indent-function 1))
+   (eval . (put 'test-error 'scheme-indent-function 1))
    (eval . (put 'call-with-input-string 'scheme-indent-function 1))
    (eval . (put 'call-with-port 'scheme-indent-function 1))
    (eval . (put 'guard 'scheme-indent-function 1))
@@ -206,6 +228,7 @@
    (eval . (put 'with-imported-modules 'scheme-indent-function 1))
    (eval . (put 'with-extensions 'scheme-indent-function 1))
    (eval . (put 'with-parameters 'scheme-indent-function 1))
+   (eval . (put 'with-transformation 'scheme-indent-function 1))
    (eval . (put 'let-system 'scheme-indent-function 1))
    (eval . (put 'with-build-variables 'scheme-indent-function 2))
 
@@ -220,6 +243,7 @@
 
    (eval . (put 'call-with-progress-reporter 'scheme-indent-function 1))
    (eval . (put 'with-repository 'scheme-indent-function 2))
+   (eval . (put 'with-sparse-checkout 'scheme-indent-function 2))
    (eval . (put 'with-temporary-git-repository 'scheme-indent-function 2))
    (eval . (put 'with-served-git-repository 'scheme-indent-function 2))
    (eval . (put 'with-environment-variables 'scheme-indent-function 1))
@@ -255,6 +279,7 @@
    (eval . (put 'manifest-entry 'scheme-indent-function 0))
    (eval . (put 'manifest-pattern 'scheme-indent-function 0))
    (eval . (put 'manifest-transaction 'scheme-indent-function 0))
+   (eval . (put 'modify-json 'scheme-indent-function 1))
    (eval . (put 'node-type 'scheme-indent-function 0))
    (eval . (put 'origin 'scheme-indent-function 0))
    (eval . (put 'package 'scheme-indent-function 0))
@@ -381,7 +406,6 @@
    (eval . (put 'debootstrap-configuration 'scheme-indent-function 0))
    (eval . (put 'dhcp-client-configuration 'scheme-indent-function 0))
    (eval . (put 'dhcpcd-configuration 'scheme-indent-function 0))
-   (eval . (put 'dhcpd-configuration 'scheme-indent-function 0))
    (eval . (put 'dicod-configuration 'scheme-indent-function 0))
    (eval . (put 'dict-configuration 'scheme-indent-function 0))
    (eval . (put 'directory-server-instance-configuration 'scheme-indent-function 0))

@@ -62,7 +62,7 @@
               (commit (string-append "v" version))))
        (file-name (git-file-name name version))
        (sha256
-        (base32 "1ljri4fxlq8cvjsg582mp5lyl9mnrw2y9r3yxcq9wfms2p5p2c82"))))
+        (base32 "18n72lpm67sd7vrbv31117xxc432gc7wnwlzybgdg0bk7933nyn9"))))
     (build-system copy-build-system)
     (arguments
      (list

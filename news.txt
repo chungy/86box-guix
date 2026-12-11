@@ -9,4 +9,17 @@
 removed from the project, removing the use for the @code{86box-git-ndr}
 package.  As such the package has been removed from this Guix channel.  Please
 migrate to the @code{86box-git} package instead if you have been using
-@code{86box-git-ndr}."))))
+@code{86box-git-ndr}.")))
+ (entry (commit "793a9eb525129d9f092527486f9c6949cacb4575")
+        (title (en "@code{86box-roms} and @code{86box-roms-git} removed Roland ROMs"))
+        (body (en "The 86Box project received a DMCA takedown request for the
+Roland ROMs related to the CM32 and MT32 MIDI synthesizers, and in response
+complied with the request by rewriting the Git repository to remove the
+offending files.
+
+As of 2026-12-10, the ROMs repository no longer includes these files, but the
+emulator can still load them when placed into a search path (such as
+@file{~/.local/share/86Box/roms}) with the old names.  Both the stable release
+and Git snapshot versions of 86Box are affected, and it will become difficult
+to build versions of the 86Box Guix channel before this date with the missing
+upstream files."))))
