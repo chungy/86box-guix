@@ -40,14 +40,14 @@
   #:use-module (gnu packages vulkan)
   #:use-module (gnu packages xml))
 
-(define %86box-git-date          "20261222142344")
-(define %86box-roms-git-date     "20261221212901")
+(define %86box-git-date          "20261222153915")
+(define %86box-roms-git-date     "20261222153933")
 (define %86box-assets-git-date   "20261003032658")
-(define %86box-git-commit        "821d8a4ed98c418884d1f6c5016fe75735fb4964")
-(define %86box-roms-git-commit   "0a1beafae2b57e50f4906f06d5cb483bbc8d1cf8")
+(define %86box-git-commit        "9006003f23a2ce987113f4e89eabba35f892884a")
+(define %86box-roms-git-commit   "cf24343a01526ca08f499fba351380bfa48e1bb2")
 (define %86box-assets-git-commit "82de0b6c1e070e606c5ca23ac3a33c2c486ece26")
-(define %86box-git-hash          "1ix2nnxqsn8c3n0y0476bjfw5qrh1dlpxi2ca5ibzs4xmwaw1a3b")
-(define %86box-roms-git-hash     "0yjrqvxlz61y29mi6593269kzv49zimc2arb4psns3p1amswi5x0")
+(define %86box-git-hash          "0h3x3mxz1hhvfm128rvm1d41l115pn9r3pv2mmya3b1mhg1j4d87")
+(define %86box-roms-git-hash     "0x1hgy0cfvkx9kiq9va7sa4qm2hsqxwvc7y1wg9d307gc3sf16sc")
 (define %86box-assets-git-hash   "02jwp4zdvvpnaydpjkc6zm5wn98106xk7sbrlx76ay96v0lwk7wi")
 
 (define-public 86box-roms
