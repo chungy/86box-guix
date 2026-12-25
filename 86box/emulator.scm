@@ -41,13 +41,13 @@
   #:use-module (gnu packages xml))
 
 (define %86box-git-date          "20261225024224")
-(define %86box-roms-git-date     "20261223160651")
+(define %86box-roms-git-date     "20261225043640")
 (define %86box-assets-git-date   "20261003032658")
 (define %86box-git-commit        "31c0ba8c73168287d557faf92d5e9db9f37e91c3")
-(define %86box-roms-git-commit   "a3a1bcf85d8bd34b6e558b497b59b9cd9631d985")
+(define %86box-roms-git-commit   "8410a0424cce618a4eeeb335475195c7ec16aea8")
 (define %86box-assets-git-commit "82de0b6c1e070e606c5ca23ac3a33c2c486ece26")
 (define %86box-git-hash          "1l6fdi40qd0f6qgksl8wxzky2jdbinbakhc1rc5hycw2nmrh5hml")
-(define %86box-roms-git-hash     "048p5iq6zam072hpdxbjp9d5db3z6qk18ydy1dbwz2qqkn2rzbvg")
+(define %86box-roms-git-hash     "0jvj087cak725gvfnvm0fdplfx7m7wfcfm5fn46zfk08x1rc6b8p")
 (define %86box-assets-git-hash   "02jwp4zdvvpnaydpjkc6zm5wn98106xk7sbrlx76ay96v0lwk7wi")
 
 (define-public 86box-roms
