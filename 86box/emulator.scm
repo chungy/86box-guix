@@ -40,13 +40,13 @@
   #:use-module (gnu packages vulkan)
   #:use-module (gnu packages xml))
 
-(define %86box-git-date          "20270101215557")
+(define %86box-git-date          "20270101220546")
 (define %86box-roms-git-date     "20270101064940")
 (define %86box-assets-git-date   "20261003032658")
-(define %86box-git-commit        "a740e10d62e6d63e5e0c2d09f8f95b3377ec92aa")
+(define %86box-git-commit        "be25d6730bc93af8ec3dc6a6f433acc1b8dbfe73")
 (define %86box-roms-git-commit   "a453f05e6218156fe1501dd1ee0588450e506820")
 (define %86box-assets-git-commit "82de0b6c1e070e606c5ca23ac3a33c2c486ece26")
-(define %86box-git-hash          "12c6rj2ihrc3hcnrq2b1nspdksfk1ywzhj5hgv2r1mn8b2d7lggv")
+(define %86box-git-hash          "185kgy0703ldv2gsnmbalwwf1diigq9qlyz2l43ljxrwwv4bnq1f")
 (define %86box-roms-git-hash     "0h1mgs3a84cawwkh6pp9q45c9ag6pg81jrv13y4n2cc52j4y3f49")
 (define %86box-assets-git-hash   "02jwp4zdvvpnaydpjkc6zm5wn98106xk7sbrlx76ay96v0lwk7wi")
 
